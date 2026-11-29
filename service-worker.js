@@ -1,4 +1,4 @@
-const CACHE_NAME = `${location.hostname}_261029_2100`,
+const CACHE_NAME = `${location.hostname}_xslt-e351cc83`,
     urlsToCache = [
         './'
         , './register-pwa.js'
